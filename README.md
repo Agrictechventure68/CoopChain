@@ -88,7 +88,6 @@ CoopChain/
     ├── demo-video.mp4
     └── pitch-deck.pdf
 
-
 🎯 IMPACT
 
 Builds trust & transparency in cooperatives.
@@ -103,6 +102,7 @@ Strengthens Africa’s cooperative ecosystem with Web3 financial inclusion.
 🔗 LINKS
 
 GitHub Repo: https://github.com/Agrictechventure68/CoopChain
+Demo Link 🔗:https://youtube.com/shorts/8oRv6B2rrtM?si=aThW_j5ItUs4nKlG
 
 Hackathon: Hedera Africa Hackathon 2025
 
