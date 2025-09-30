@@ -102,8 +102,11 @@ Strengthens Africa’s cooperative ecosystem with Web3 financial inclusion.
 🔗 LINKS
 
 GitHub Repo: https://github.com/Agrictechventure68/CoopChain
+
 Demo Link 🔗:https://youtube.com/shorts/8oRv6B2rrtM?si=aThW_j5ItUs4nKlG
 
+Pitch Deck Link 🔗:
+https://docs.google.com/presentation/d/19Hf3jcxMz4IriI4Ivs77E3nWyxfkuVLtKnz0rEJYF9o/edit?usp=drivesdk
 Hackathon: Hedera Africa Hackathon 2025
 
 Category: Onchain Finance & RWA
